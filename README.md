@@ -95,6 +95,7 @@ The foundation. Where you actually find literature.
 - [Elicit](https://elicit.org/) — Also covers extraction: structured tables from hundreds of papers simultaneously. Integrates well with Rayyan/Covidence output.
 
 ---
+- [OpiCalc Research PICO Search String Builder](https://www.opicalc.com/research/tools/pico-search-string) — Free browser tool for drafting a PICO-based search. Review and adapt the query for each database.
 
 ## Reading & PDF Analysis
 
